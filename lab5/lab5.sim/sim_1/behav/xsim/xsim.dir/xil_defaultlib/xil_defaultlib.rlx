@@ -1,0 +1,11 @@
+0.7
+2020.2
+May  7 2023
+15:24:31
+C:/Users/student/Desktop/Constantinescu-Theodor/lab5/lab5.sim/sim_1/behav/xsim/glbl.v,1683266558,verilog,,,,glbl,,,,,,,,
+C:/Users/student/Desktop/Constantinescu-Theodor/lab5/lab5.srcs/sim_1/new/rez_sim.v,1747126276,verilog,,,,rez_sim,,,,,,,,
+C:/Users/student/Desktop/Constantinescu-Theodor/lab5/lab5.srcs/sources_1/new/adunare.v,1747120625,verilog,,C:/Users/student/Desktop/Constantinescu-Theodor/lab5/lab5.srcs/sources_1/new/inmultire.v,,adunare,,,,,,,,
+C:/Users/student/Desktop/Constantinescu-Theodor/lab5/lab5.srcs/sources_1/new/inmultire.v,1747125050,verilog,,C:/Users/student/Desktop/Constantinescu-Theodor/lab5/lab5.srcs/sources_1/new/reg1.v,,inmultire,,,,,,,,
+C:/Users/student/Desktop/Constantinescu-Theodor/lab5/lab5.srcs/sources_1/new/reg1.v,1745915737,verilog,,C:/Users/student/Desktop/Constantinescu-Theodor/lab5/lab5.srcs/sources_1/new/rezultat.v,,reg1,,,,,,,,
+C:/Users/student/Desktop/Constantinescu-Theodor/lab5/lab5.srcs/sources_1/new/rezultat.v,1747124997,verilog,,C:/Users/student/Desktop/Constantinescu-Theodor/lab5/lab5.srcs/sources_1/new/scadere.v,,rezultat,,,,,,,,
+C:/Users/student/Desktop/Constantinescu-Theodor/lab5/lab5.srcs/sources_1/new/scadere.v,1747120990,verilog,,C:/Users/student/Desktop/Constantinescu-Theodor/lab5/lab5.srcs/sim_1/new/rez_sim.v,,scadere,,,,,,,,

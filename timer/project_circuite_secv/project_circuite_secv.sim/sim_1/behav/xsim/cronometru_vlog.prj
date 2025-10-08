@@ -1,0 +1,13 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../project_circuite_secv.srcs/sources_1/new/afisare_7seg.v" \
+"../../../../project_circuite_secv.srcs/sources_1/new/bin2bcd.v" \
+"../../../../project_circuite_secv.srcs/sources_1/new/divizor_ceas.v" \
+"../../../../project_circuite_secv.srcs/sources_1/new/numarator.v" \
+"../../../../project_circuite_secv.srcs/sources_1/new/cronometru.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,26 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.75",
+   "Default View_TopLeft":"-1277,-771",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
+#  -string -flagsOSRD
+preplace port port-id_clk_0 -pg 1 -lvl 0 -x -1180 -y -620 -defaultsOSRD
+preplace portBus out1 -pg 1 -lvl 4 -x 250 -y -270 -defaultsOSRD
+preplace portBus in1 -pg 1 -lvl 0 -x -1180 -y -370 -defaultsOSRD
+preplace portBus in2 -pg 1 -lvl 0 -x -1180 -y -350 -defaultsOSRD
+preplace portBus in3 -pg 1 -lvl 0 -x -1180 -y -260 -defaultsOSRD
+preplace inst util_vector_logic_0 -pg 1 -lvl 1 -x -690 -y -360 -defaultsOSRD
+preplace inst util_vector_logic_2 -pg 1 -lvl 2 -x -130 -y -270 -defaultsOSRD
+preplace inst ila_0 -pg 1 -lvl 3 -x 120 -y -610 -defaultsOSRD
+preplace netloc Op1_0_1 1 0 1 NJ -370
+preplace netloc Op2_0_1 1 0 1 NJ -350
+preplace netloc Op2_1_1 1 0 2 NJ -260 NJ
+preplace netloc util_vector_logic_0_Res 1 1 1 -540 -360n
+preplace netloc util_vector_logic_2_Res 1 2 2 30 -270 N
+preplace netloc clk_0_1 1 0 3 NJ -620 NJ -620 NJ
+levelinfo -pg 1 -1180 -690 -130 120 250
+pagesize -pg 1 -db -bbox -sgen -1310 -680 400 140
+"
+}
+0
